@@ -1,4 +1,4 @@
-var CACHE = 'nazzel-v1';
+var CACHE = 'nazzel-v2';
 var SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'films.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', function (e) {
@@ -16,7 +16,7 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
 
-  // archive.org API + images: network first, fall back to cache
+  // archive.org API + thumbnails: network first, cache as fallback
   if (url.hostname.endsWith('archive.org')) {
     e.respondWith(fetch(req).then(function (res) {
       var copy = res.clone();
@@ -28,12 +28,13 @@ self.addEventListener('fetch', function (e) {
 
   if (url.origin !== location.origin) return;
 
+  // own shell: serve cached copy, refresh in background so updates land next open
   e.respondWith(caches.match(req).then(function (hit) {
-    if (hit) return hit;
-    return fetch(req).then(function (res) {
+    var net = fetch(req).then(function (res) {
       var copy = res.clone();
       caches.open(CACHE).then(function (c) { c.put(req, copy); }).catch(function () {});
       return res;
-    });
+    }).catch(function () { return hit; });
+    return hit || net;
   }));
 });
