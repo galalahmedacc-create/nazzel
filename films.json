@@ -1,0 +1,181 @@
+{
+ "films": [
+  {
+   "id": "The_Night_of_Counting_the_Years",
+   "title": "المومياء",
+   "orig": "The Night of Counting the Years",
+   "year": "1969",
+   "cat": "eg",
+   "lic": "http://creativecommons.org/licenses/publicdomain/",
+   "desc": "فيلم شادي عبد السلام ١٩٦٩، واحد من أهم أفلام السينما المصرية. أرشيف الإنترنت بيقول إنه ملكية عامة — راجع صفحة الفيلم قبل أي استخدام غير المشاهدة.",
+   "thumb": "https://archive.org/services/img/The_Night_of_Counting_the_Years",
+   "size": 180044037,
+   "files": [
+    {
+     "name": "the-night-of-counting-the-years-1.ogv",
+     "size": 180044037
+    },
+    {
+     "name": "the-night-of-counting-the-years-1_512kb.mp4",
+     "size": 192062336
+    },
+    {
+     "name": "the-night-of-counting-the-years-2.ogv",
+     "size": 225287221
+    },
+    {
+     "name": "the-night-of-counting-the-years-2_512kb.mp4",
+     "size": 240843685
+    }
+   ]
+  },
+  {
+   "id": "date-wine-1998",
+   "title": "عرق البلح",
+   "orig": "Date Wine",
+   "year": "1998",
+   "cat": "eg",
+   "lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "desc": "فيلم رضوان الكاشف ١٩٩٨ عن صعيد مصر. نسخة بترجمة إنجليزي، مرخّصة ملكية عامة على الأرشيف.",
+   "thumb": "https://archive.org/services/img/date-wine-1998",
+   "size": 1131117340,
+   "files": [
+    {
+     "name": "Date Wine (1998).ia.mp4",
+     "size": 1131117340
+    }
+   ]
+  },
+  {
+   "id": "54614-egypts-hollywood-vwr",
+   "title": "مصر هوليوود الشرق",
+   "orig": "1950s Egyptian Film Industry",
+   "year": "1955",
+   "cat": "about",
+   "lic": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "desc": "خبر سينمائي عن ستوديوهات السينما المصرية في الخمسينات، وكلام عن سامية جمال. رخصة Creative Commons.",
+   "thumb": "https://archive.org/services/img/54614-egypts-hollywood-vwr",
+   "size": 33900574,
+   "files": [
+    {
+     "name": "54614 Egypts Hollywood_vwr.mp4",
+     "size": 33900574
+    }
+   ]
+  },
+  {
+   "id": "the.-egyptian.-1954",
+   "title": "المصري",
+   "orig": "The Egyptian",
+   "year": "1954",
+   "cat": "about",
+   "lic": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "desc": "فيلم هوليوودي ١٩٥٤ عن مصر القديمة، عن رواية ميكا والتاري. مرخّص CC BY-NC-ND.",
+   "thumb": "https://archive.org/services/img/the.-egyptian.-1954",
+   "size": 1348330424,
+   "files": [
+    {
+     "name": "The Egyptian (1954)/The.Egyptian.1954.mp4",
+     "size": 1348330424
+    }
+   ]
+  },
+  {
+   "id": "son-of-samson-1960",
+   "title": "ابن شمشون",
+   "orig": "Son of Samson",
+   "year": "1960",
+   "cat": "about",
+   "lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "desc": "فيلم إيطالي ١٩٦٠ عن مصر الفرعونية، بطولة مارك فورست. ملكية عامة.",
+   "thumb": "https://archive.org/services/img/son-of-samson-1960",
+   "size": 1378219988,
+   "files": [
+    {
+     "name": "Son of Samson 1960.mp4",
+     "size": 1378219988
+    }
+   ]
+  },
+  {
+   "id": "Cleopatra_1912",
+   "title": "كليوباترا",
+   "orig": "Cleopatra",
+   "year": "1912",
+   "cat": "about",
+   "lic": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "desc": "نسخة ١٩١٢ من قصة كليوباترا، من أقدم الأفلام الباقية عن مصر البطلمية. ملكية عامة.",
+   "thumb": "https://archive.org/services/img/Cleopatra_1912",
+   "size": 332213458,
+   "files": [
+    {
+     "name": "Cleopatra.ogv",
+     "size": 332213458
+    },
+    {
+     "name": "Cleopatra.mp4",
+     "size": 701450752
+    }
+   ]
+  },
+  {
+   "id": "TheGhoul",
+   "title": "الغول",
+   "orig": "The Ghoul",
+   "year": "1933",
+   "cat": "about",
+   "lic": "http://creativecommons.org/licenses/publicdomain/",
+   "desc": "فيلم رعب إنجليزي ١٩٣٣ عن تابوت مصري ولعنة فرعونية. ملكية عامة.",
+   "thumb": "https://archive.org/services/img/TheGhoul",
+   "size": 299385590,
+   "files": [
+    {
+     "name": "TheGhoul_1933_512kb.mp4",
+     "size": 299385590
+    },
+    {
+     "name": "TheGhoul_1933.ogv",
+     "size": 323747583
+    },
+    {
+     "name": "TheGhoul_1933.mp4",
+     "size": 428649564
+    }
+   ]
+  },
+  {
+   "id": "gypped-in-egypt-1930",
+   "title": "جيبّد إن إيجيبت",
+   "orig": "Gypped in Egypt",
+   "year": "1930",
+   "cat": "about",
+   "lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "desc": "كارتون ١٩٣٠ عن مصر والآثار. ملكية عامة.",
+   "thumb": "https://archive.org/services/img/gypped-in-egypt-1930",
+   "size": 88743629,
+   "files": [
+    {
+     "name": "Gypped in Egypt (1930).ia.mp4",
+     "size": 88743629
+    }
+   ]
+  },
+  {
+   "id": "somewhere-in-egypt-1943",
+   "title": "في مصر",
+   "orig": "Somewhere in Egypt",
+   "year": "1943",
+   "cat": "about",
+   "lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "desc": "فيلم ١٩٤٣ من زمن الحرب العالمية التانية، أحداثه في مصر. ملكية عامة.",
+   "thumb": "https://archive.org/services/img/somewhere-in-egypt-1943",
+   "size": 38269409,
+   "files": [
+    {
+     "name": "Somewhere in Egypt (1943).mp4",
+     "size": 38269409
+    }
+   ]
+  }
+ ]
+}
