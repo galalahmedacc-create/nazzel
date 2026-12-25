@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<title>نزّل</title>
+<meta name="description" content="حمّل ملفاتك، وأفلام ملكية عامة من أرشيف الإنترنت.">
+<meta name="theme-color" content="#0A0B0D">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3.5v10.2"/><path d="M7.6 9.6 12 14l4.4-4.4"/><path d="M4.5 16.5v2.2c0 .9.7 1.6 1.6 1.6h11.8c.9 0 1.6-.7 1.6-1.6v-2.2"/>
+        </svg>
+      </div>
+      <div class="brandtext">
+        <h1>نزّل</h1>
+        <p>حمّل اللي ليك</p>
+      </div>
+    </div>
+    <button class="iconbtn" id="installbtn" hidden aria-label="ثبّت التطبيق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v9"/><path d="m8.5 9.5 3.5 3.5 3.5-3.5"/><path d="M5 19h14"/></svg>
+    </button>
+  </header>
+
+  <nav class="seg" role="tablist" aria-label="الأقسام">
+    <button class="seg-btn is-on" data-tab="link" role="tab" aria-selected="true">لينك</button>
+    <button class="seg-btn" data-tab="archive" role="tab" aria-selected="false">أرشيف</button>
+  </nav>
+
+  <main>
+    <section class="pane" id="pane-link">
+      <div class="card">
+        <label class="lbl" for="url">لينك الملف</label>
+        <div class="field">
+          <textarea id="url" rows="3" dir="ltr" spellcheck="false" placeholder="https://example.com/video.mp4" inputmode="url"></textarea>
+        </div>
+        <div class="fieldrow">
+          <button class="mini" id="pastebtn" type="button">لصق من الحافظة</button>
+          <button class="mini" id="clearbtn" type="button">مسح</button>
+        </div>
+        <button class="primary" id="gobtn" type="button">حمّل الملف</button>
+        <div class="prog" id="prog" hidden>
+          <div class="track"><i id="bar"></i></div>
+          <div class="progtxt"><span id="pct">0%</span><span id="bytes"></span></div>
+        </div>
+        <div class="msg" id="msg" hidden></div>
+        <button class="ghost" id="openbtn" type="button" hidden>افتح في المتصفح</button>
+      </div>
+
+      <div class="hint">
+        <p><b>لينك الملف نفسه، مش صفحة فيها فيديو.</b> يعني يبدأ بـ https وينتهي بـ <span dir="ltr">mp4 / mp3 / m4a / webm / jpg</span>.</p>
+        <p>لينكات يوتيوب ونتفليكس والمواقع اللي بتمنع التحميل مش هتشتغل. التطبيق مش بيلف على أي حماية، ومش بينزّل غير اللي ليك حق فيه.</p>
+      </div>
+    </section>
+
+    <section class="pane" id="pane-archive" hidden>
+      <div class="search">
+        <svg class="sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input id="q" type="search" placeholder="دوّر على فيلم أو ممثل…" autocomplete="off">
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip is-on" data-cat="eg" type="button">مصرية</button>
+        <button class="chip" data-cat="about" type="button">عن مصر</button>
+        <button class="chip" data-cat="all" type="button">كل المرخّص</button>
+      </div>
+      <div class="list" id="list"></div>
+      <p class="note" id="archnote">كل حاجة هنا من أرشيف الإنترنت، ومرخّصة للتحميل (ملكية عامة أو Creative Commons). الترخيص مكتوب على كل فيلم — راجعه لو هتستخدمه في حاجة غير المشاهدة.</p>
+    </section>
+  </main>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="scrim" id="scrim"></div>
+  <div class="panel" id="panel" role="dialog" aria-modal="true"></div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
